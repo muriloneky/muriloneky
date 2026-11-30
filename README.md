@@ -49,6 +49,7 @@ Hoje estou no **suporte técnico avançado da Internet Way**, onde lido no dia a
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | 📊 [**Análise de Vendas**](https://github.com/muriloneky/projeto-analise-vendas) | Pipeline completo de dados: geração, limpeza (ETL), banco SQL, consultas analíticas, gráficos e relatório | Python · pandas · SQLite · matplotlib |
+| 🛰️ [**Auditor de Chamados de Rede**](https://github.com/muriloneky/auditor-chamados-rede) | Automação que confere os chamados dos técnicos de campo: IP, gateway, VLAN, MAC, serial GPON, potência óptica e ping | Python · Redes · GPON |
 | 🚀 [**Rockets Low Costs**](https://github.com/muriloneky/Rockets-Low-Costs) | Sistema web com login, cadastro de usuários, cotações e lançamentos de foguetes | PHP · Laravel · MySQL · Bootstrap |
 | 🛸 [**Rick and Morty App**](https://github.com/muriloneky/apirick-and-morty) | Aplicação que consome a API pública de Rick and Morty, com lista e detalhes de personagens | Vue.js · Vuex · Axios |
 | 🔴 [**Pokédex**](https://github.com/muriloneky/pokedex) | Pokédex que busca Pokémon por nome ou número usando a PokéAPI | HTML · CSS · JavaScript |
